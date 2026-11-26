@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsiv Navbar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul class="sidebar">
+            <li onclick=hidesider()> <a href="#"><img src="close_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="hide"></a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Forun</a></li>
+            <li><a href="#">Login</a></li>
+        </ul>
+
+        <ul>
+            <li><a href="#">AURELLE</a></li>
+            <li class="hideOnMobile"><a href="#">Blog</a></li>
+            <li class="hideOnMobile"><a href="#">Products</a></li>
+            <li class="hideOnMobile"><a href="#">About</a></li>
+            <li class="hideOnMobile"><a href="#">Forun</a></li>
+            <li class="hideOnMobile"><a href="#">Login</a></li>
+            <li class="menu-button" onclick=showsider()> <a href="#"><img src="menu_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="menu"></a></li>
+        </ul>
+
+
+
+        <script>
+
+            function showsider(){
+                const sidebar = document.querySelector('.sidebar')
+                sidebar.style.display = 'flex'
+            }
+            function hidesider(){
+                const sidebar =document.querySelector('.sidebar')
+                sidebar.style.display = 'none'
+            } 
+
+        </script>
+    </nav>
+    
+</body>
+</html>
